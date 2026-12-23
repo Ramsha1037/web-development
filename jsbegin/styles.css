@@ -1,0 +1,19 @@
+body{
+    text-align: center;
+    background-color: cornflowerblue;
+}
+button{
+    border: none;
+    padding: 10px 5px 10px 5px;
+    color: aliceblue;
+    border-radius: 5px;
+}
+#increment 
+{
+    background-color :darkred;
+
+}
+#save
+{
+    background-color: green;
+}

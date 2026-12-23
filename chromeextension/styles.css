@@ -1,0 +1,30 @@
+body
+{
+    margin : 0;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    
+    background-color: #F9B6B8;
+
+}
+#save
+{
+    background-color: #8B162B;
+    color: aliceblue;
+    border: none;
+    padding: 5px 15px 5px 15px;
+    
+}
+
+input{
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+    border: 1px solid #8B162B;
+    font-weight: bold;
+}
+button
+{
+    padding-top: 10px;
+}

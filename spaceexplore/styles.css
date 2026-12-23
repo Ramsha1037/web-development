@@ -1,0 +1,49 @@
+body{
+    
+    text-align: center;
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Orbitron", sans-serif;
+    
+    
+}
+.mains{
+    background-image: url(giphy.webp);
+    background-size: cover;
+    padding: 10px 0 500px 0;
+
+}
+h3{
+    padding: 10px 10px 50px 10px;
+    color: paleturquoise;
+}
+
+
+h1{
+    color: plum;
+}
+.button
+{
+    padding: 5px 10px;
+    background-color: whitesmoke;
+    border-radius: 10px;
+    font-family: "Orbitron", sans-serif;
+
+}
+.ctr
+{
+    border-bottom: 4px solid whitesmoke;
+}
+#spaceX
+{
+    display: block;
+    width: 100px;
+    height: auto;
+    margin: 0 auto;
+    padding-top: 10px;
+    object-fit: contain;
+}
+.title
+{
+    text-shadow: 0 0 2px white;
+}

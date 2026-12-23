@@ -1,0 +1,36 @@
+body
+{
+    background-image: url(greeen.jpg);
+    color: #340b0d;
+    text-align: center;
+    font-weight: bold;
+}
+p{
+    color: aliceblue;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+#message
+{
+    font-style: italic;
+}
+
+.start , .new
+{
+    width: 150px;
+    background-color: black;
+    color: wheat;
+    padding-bottom: 5px;
+    padding-top: 5px;
+    font-weight: bold;
+    border: none;
+    border-radius: 2px;
+}
+#button
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+
+}
