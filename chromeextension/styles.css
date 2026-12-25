@@ -7,15 +7,22 @@ body
     background-color: #F9B6B8;
 
 }
-#save
+#save 
 {
     background-color: #8B162B;
     color: aliceblue;
-    border: none;
+    border: 1px solid  #8B162B;
     padding: 5px 15px 5px 15px;
     
 }
-
+#delete
+{
+    background-color: none;
+    color: #8B162B;
+    border: 1px solid  #8B162B;
+    padding: 5px 15px 5px 15px;
+    
+}
 input{
     width: 100%;
     padding: 10px;
